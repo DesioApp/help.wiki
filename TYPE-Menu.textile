@@ -1,0 +1,10 @@
+*MENU*
+<pre><code>  "MENU": [
+    {
+      "TITLE": "Voce 1"
+    },
+    {
+      "TITLE": "Voce 2"
+    }
+  ]
+</code></pre>
