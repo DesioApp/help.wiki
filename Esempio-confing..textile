@@ -1,0 +1,7 @@
+<pre><code>{
+  "VERSION": 1,
+  "ACTION": {
+    "TITLE": "Titolo",
+    "SUBTITLE": "Sottotitolo"
+  }
+}</code></pre>
