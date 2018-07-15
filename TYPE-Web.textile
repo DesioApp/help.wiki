@@ -1,0 +1,4 @@
+<pre><code>  "TYPE": "WEB",
+  "WEB": {
+    "LINK": "url"
+  }</code></pre>
