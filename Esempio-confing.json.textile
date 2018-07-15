@@ -2,6 +2,7 @@
   "VERSION": 1,
   "ACTION": {
     "TITLE": "Titolo",
-    "SUBTITLE": "Sottotitolo"
+    "SUBTITLE": "Sottotitolo",
+    "TYPE": "*TYPE*"
   }
 }</code></pre>
