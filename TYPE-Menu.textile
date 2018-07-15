@@ -1,5 +1,5 @@
-*MENU*
-<pre><code>  "MENU": [
+<pre><code>  "TYPE": "MENU",
+  "MENU": [
     {
       "TITLE": "Voce 1"
     },
